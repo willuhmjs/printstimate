@@ -30,11 +30,11 @@
 		"svelte-preprocess": "^5.1.4",
 		"tslib": "^2.8.1",
 		"typescript": "~5.4.5",
-		"vite": "^4.5.14",
+		"vite": "^6.4.6",
 		"vitest": "^0.34.6"
 	},
 	"resolutions": {
-		"vite": "4.5.14",
+		"vite": "6.4.6",
 		"vitest/**/tinypool": "^2.1.2",
 		"undici": "^6.29.1"
 	},
